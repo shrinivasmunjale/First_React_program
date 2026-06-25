@@ -1,0 +1,62 @@
+[
+  {
+    "id": "stranger-things",
+    "name": "Stranger Things",
+    "img_url": "./images/s1.jpg" ,
+    "rating": 8.7,
+    "description": "A group of young friends witness supernatural forces and secret government exploits.",
+    "cast": ["Winona Ryder", "David Harbour", "Millie Bobby Brown"],
+    "genre": ["Drama", "Fantasy", "Horror"],
+    "watch_url": "https://www.netflix.com/title/80057281"
+  },
+  {
+    "id": "money-heist",
+    "name": "Money Heist",
+    "img_url": "./images/s2.jpg",
+    "rating": 8.2,
+    "description": "A criminal mastermind known as The Professor plans the biggest heist in history.",
+    "cast": ["Alvaro Morte", "Ursula Corbero", "Itziar Ituno"],
+    "genre": ["Crime", "Drama", "Thriller"],
+    "watch_url": "https://www.netflix.com/title/80192098"
+  },
+  {
+    "id": "the-witcher",
+    "name": "The Witcher",
+    "img_url": "./images/s3.jpg",
+    "rating": 8.0,
+    "description": "Geralt of Rivia, a mutated monster hunter, struggles to find his place in a world.",
+    "cast": ["Henry Cavill", "Freya Allan", "Anya Chalotra"],
+    "genre": ["Action", "Adventure", "Fantasy"],
+    "watch_url": "https://www.netflix.com/title/80189685"
+  },
+  {
+    "id": "wednesday",
+    "name": "Wednesday",
+    "img_url": "./images/s4.jpg",
+    "rating": 8.1,
+    "description": "Wednesday Addams investigates mysterious murders while attending Nevermore Academy.",
+    "cast": ["Jenna Ortega", "Emma Myers", "Hunter Doohan"],
+    "genre": ["Comedy", "Fantasy", "Mystery"],
+    "watch_url": "https://www.netflix.com/title/81231974"
+  },
+  {
+    "id": "dark",
+    "name": "Dark",
+    "img_url": "./images/s5.jpg",
+    "rating": 8.7,
+    "description": "A family saga with a supernatural twist set in a German town.",
+    "cast": ["Louis Hofmann", "Lisa Vicari", "Maja Schone"],
+    "genre": ["Mystery", "Sci-Fi", "Thriller"],
+    "watch_url": "https://www.netflix.com/title/80100172"
+  },
+  {
+    "id": "squid-game",
+    "name": "Squid Game",
+    "img_url": "./images/s4.jpg",
+    "rating": 8.0,
+    "description": "Hundreds of cash-strapped players accept an invitation to compete in deadly games.",
+    "cast": ["Lee Jung-jae", "Park Hae-soo", "Wi Ha-joon"],
+    "genre": ["Action", "Drama", "Thriller"],
+    "watch_url": "https://www.netflix.com/title/81040344"
+  }
+]
