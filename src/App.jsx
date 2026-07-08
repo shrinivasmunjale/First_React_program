@@ -1,17 +1,18 @@
 
-import Netflix  from "./components/netflix"
+// import Netflix  from "./components/netflix"
 
-
+// import { Toggle } from "./projects/toggleButton"
+import {Todo} from "./projects/todo/todo"
 
 function App() {
   
   return (
     <>
-    <h1>Best Netflix Series</h1>
-    <section className="container">
-      <Netflix/>
+    <section>
+      <Todo/>
     </section>
-</>
+
+    </>
   )    
 }
 
